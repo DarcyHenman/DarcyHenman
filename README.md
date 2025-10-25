@@ -5,13 +5,13 @@ I'm a creative technologist and computer science graduate from the Queensland Un
 Assembly, C, C#, Java, Javascript, Python
 
 ## 🧠 Skillset and Interests
-Networking technologies, UI/UX design, Databases (MySQL), Microcontrollers, Embedded systems, Algorithms, Interactive media, Adobe suite (Premiere Pro/Photoshop), Film production.
+Networking Technologies, UI/UX Design, Databases (MySQL), Microcontrollers, Embedded Systems, Algorithms, Interactive Media, Adobe Suite (Premiere Pro/Photoshop).
 
 ## 💼 Experience
-Backend Developer (Javascript/Node.js)- Relay Consulting Services
+Backend Developer (Javascript/Node.js) - Relay Consulting Services
 
 ## 📫 Contact
-LinkedIn: (https://au.linkedin.com/in/darcy-henman-231015166)
+LinkedIn: https://au.linkedin.com/in/darcy-henman-231015166
 Email: darcyhenman@gmail.com
 
 <!--
