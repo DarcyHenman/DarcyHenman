@@ -5,7 +5,7 @@ I'm a creative technologist and computer science graduate from the Queensland Un
 Assembly, C, C#, Java, Javascript, Python
 
 ## 🧠 Skillset and Interests
-Networking Technologies, UI/UX Design, Databases (MySQL), Microcontrollers, Embedded Systems, Algorithms, Interactive Media, Adobe Suite (Premiere Pro/Photoshop).
+Networking Technologies, UI/UX Design, Databases (MySQL), Microcontrollers, Embedded Systems, Algorithms, Interactive Media, Adobe Suite.
 
 ## 💼 Experience
 Backend Developer (Javascript/Node.js) - Relay Consulting Services
